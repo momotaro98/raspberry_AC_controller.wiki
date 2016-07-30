@@ -4,6 +4,8 @@ Infrared Signal
 
 2016-07-28 now
 
+AC Operating Signals
+
 off
 dry
 blast
@@ -33,3 +35,34 @@ warm27auto
 warm28auto
 warm29auto
 warm30auto
+
+
+Reserve Signals
+
+undo
+off01
+off02
+off03
+off04
+off05
+off06
+off07
+off08
+off09
+off10
+off11
+off12
+on01
+on02
+on03
+on04
+on05
+on06
+on07
+on08
+on09
+on10
+on11
+on12
+
+
